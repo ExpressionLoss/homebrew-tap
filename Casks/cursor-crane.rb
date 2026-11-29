@@ -1,6 +1,6 @@
 cask "cursor-crane" do
-  version "1.4.0"
-  sha256 "a8670e174e11a8b21bd9ad0bad04b87cca9649db0710614af58564cb03ef7cf6"
+  version "1.4.2"
+  sha256 "69f932e76057988cc23e924b82d32bae7ae335edb0bdd7fcb0ed9811b586b3f4"
 
   url "https://cursorcrane.expressionloss.com/download/#{version}/Cursor.Crane.dmg"
   name "Cursor Crane"
